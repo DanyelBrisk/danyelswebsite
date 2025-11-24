@@ -1,0 +1,1156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brisk AI Solutions - Your Mission, Amplified</title>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Lora', Georgia, serif;
+            line-height: 1.7;
+            color: #2D3748;
+            background: #FFFFFF;
+        }
+        
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Futura', 'Avenir Next', 'Montserrat', sans-serif;
+        }
+        
+        /* Navigation */
+        nav {
+            background: #FFFFFF;
+            padding: 1rem 2rem;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+            border-bottom: 3px solid #008B8B;
+        }
+        
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo-text {
+            color: #008B8B;
+            font-size: 1.5rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+        
+        .tagline-nav {
+            color: #9B59B6;
+            font-size: 1.4rem;
+            font-style: italic;
+            font-weight: 700;
+        }
+        
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+        }
+        
+        .nav-links a {
+            color: #008B8B;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s ease;
+            font-size: 1rem;
+        }
+        
+        .nav-links a:hover {
+            color: #9B59B6;
+        }
+        
+        .mobile-menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: #008B8B;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #008B8B 0%, #006666 100%);
+            color: #FFFFFF;
+            padding: 6rem 2rem;
+            text-align: center;
+        }
+        
+        .hero-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        /* HIGHLIGHTER EFFECT on headline */
+        .hero h1 {
+            font-size: 4rem;
+            font-weight: 700;
+            margin-bottom: 2.5rem;
+            line-height: 1.3;
+            background: linear-gradient(120deg, rgba(0, 139, 139, 0.3) 0%, rgba(0, 139, 139, 0.5) 40%, rgba(0, 139, 139, 0.3) 60%, rgba(0, 139, 139, 0.4) 100%);
+            padding: 1.5rem 2rem;
+            border-radius: 255px 15px 225px 15px/15px 225px 15px 255px;
+            display: inline-block;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+        }
+        
+        .hero h1 .gold-highlight {
+            color: #D4AF37;
+            font-weight: 900;
+        }
+        
+        .hero-questions {
+            font-size: 1.75rem;
+            margin-bottom: 2.5rem;
+            line-height: 1.8;
+            color: #FFD700;
+            font-weight: 700;
+        }
+        
+        .hero-question {
+            background: rgba(255, 215, 0, 0.15);
+            padding: 0.75rem 1.5rem;
+            border-radius: 10px;
+            margin: 0.75rem auto;
+            display: inline-block;
+            border-left: 4px solid #FFD700;
+            transition: all 0.3s ease;
+        }
+        
+        .hero-question:hover {
+            background: rgba(255, 215, 0, 0.25);
+            transform: translateX(5px);
+        }
+        
+        /* HIGHLIGHTER EFFECT on purple tagline */
+        .hero-tagline {
+            font-size: 2rem;
+            margin-bottom: 3rem;
+            font-weight: 700;
+            color: #9B59B6;
+            font-style: italic;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 1.25rem 2.5rem;
+            border-radius: 225px 15px 255px 15px/15px 255px 15px 225px;
+            display: inline-block;
+            box-shadow: 0 4px 15px rgba(155, 89, 182, 0.3);
+        }
+        
+        /* CTA BUTTON with two-line text */
+        .btn-primary {
+            display: inline-block;
+            background: #9B59B6;
+            color: #FFFFFF;
+            padding: 1.25rem 3.5rem;
+            font-size: 1.4rem;
+            font-weight: 700;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(155, 89, 182, 0.3);
+            border: none;
+            cursor: pointer;
+            text-align: center;
+            line-height: 1.4;
+            margin-top: 1rem;
+        }
+        
+        .btn-primary:hover {
+            background: #7C3AED;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(124, 58, 237, 0.4);
+        }
+        
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 3rem 2rem;
+        }
+        
+        section {
+            margin-bottom: 4rem;
+        }
+        
+        h2 {
+            font-size: 3rem;
+            font-weight: 700;
+            color: #008B8B;
+            margin-bottom: 1rem;
+            text-align: center;
+            position: relative;
+        }
+        
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background: linear-gradient(90deg, transparent, #D4AF37, transparent);
+        }
+        
+        /* Services Section */
+        .services-intro {
+            font-size: 1.75rem;
+            text-align: center;
+            margin-bottom: 1rem;
+            color: #008B8B;
+            font-weight: 700;
+        }
+        
+        .services-tagline {
+            font-size: 1.5rem;
+            text-align: center;
+            margin-bottom: 3rem;
+            color: #9B59B6;
+            font-weight: 600;
+            font-style: italic;
+        }
+        
+        .services-grid {
+            display: grid;
+            gap: 2rem;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .service-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0, 139, 139, 0.15);
+            transition: all 0.3s ease;
+            border-left: 5px solid #D4AF37;
+        }
+        
+        .service-card:hover {
+            box-shadow: 0 6px 30px rgba(0, 139, 139, 0.25);
+            transform: translateY(-5px);
+        }
+        
+        .service-header {
+            background: linear-gradient(135deg, #008B8B 0%, #006666 100%);
+            color: #FFFFFF;
+            padding: 2rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: all 0.3s ease;
+        }
+        
+        .service-header:hover {
+            background: linear-gradient(135deg, #006666 0%, #008B8B 100%);
+        }
+        
+        .service-header h3 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin: 0 0 0.5rem 0;
+        }
+        
+        .service-subtitle {
+            font-size: 1.4rem;
+            font-weight: 600;
+            opacity: 0.95;
+            margin: 0;
+            color: #D4AF37;
+        }
+        
+        .service-icon {
+            font-size: 2rem;
+            color: #D4AF37;
+            transition: transform 0.3s ease;
+            font-weight: 700;
+        }
+        
+        .service-card.active .service-icon {
+            transform: rotate(45deg);
+        }
+        
+        .service-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease, padding 0.4s ease;
+            background: #F7FAFC;
+        }
+        
+        .service-content.active {
+            max-height: 800px;
+            padding: 2rem;
+        }
+        
+        .service-description {
+            font-size: 1.125rem;
+            margin-bottom: 1.5rem;
+            line-height: 1.8;
+        }
+        
+        .service-when {
+            background: #FFFFFF;
+            padding: 1rem 1.5rem;
+            border-radius: 10px;
+            margin-bottom: 1.5rem;
+            border-left: 4px solid #9B59B6;
+        }
+        
+        .service-when strong {
+            color: #008B8B;
+            font-size: 1.125rem;
+        }
+        
+        .service-when-text {
+            color: #2D3748;
+            font-size: 1.0625rem;
+        }
+        
+        .service-cta {
+            margin-top: 1.5rem;
+        }
+        
+        /* Lead Magnet */
+        .lead-magnet {
+            background: linear-gradient(135deg, #9B59B6 0%, #7C3AED 100%);
+            padding: 4rem 3rem;
+            border-radius: 20px;
+            margin: 4rem auto;
+            max-width: 900px;
+            box-shadow: 0 8px 30px rgba(155, 89, 182, 0.3);
+            text-align: center;
+        }
+        
+        .lead-magnet h2 {
+            color: #FFFFFF;
+            margin-bottom: 1.5rem;
+            font-size: 2.75rem;
+        }
+        
+        .lead-magnet h2::after {
+            background: linear-gradient(90deg, transparent, #D4AF37, transparent);
+        }
+        
+        .lead-magnet p {
+            font-size: 1.25rem;
+            margin-bottom: 2rem;
+            color: #FFFFFF;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .lead-magnet-form {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        
+        .lead-magnet-form input {
+            padding: 1rem 1.5rem;
+            border-radius: 50px;
+            border: none;
+            font-size: 1rem;
+            font-family: 'Lora', Georgia, serif;
+        }
+        
+        .lead-magnet-form button {
+            padding: 1.25rem 2rem;
+            background: #D4AF37;
+            color: #FFFFFF;
+            border: none;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1.25rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+            font-family: 'Futura', 'Avenir Next', sans-serif;
+        }
+        
+        .lead-magnet-form button:hover {
+            background: #C4841D;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(212, 175, 55, 0.5);
+        }
+        
+        .lead-magnet-note {
+            font-size: 1.125rem;
+            font-weight: 600;
+            margin-top: 1rem;
+            color: #D4AF37;
+        }
+        
+        /* Quick Solutions */
+        .quick-solutions {
+            background: #FFFFFF;
+            padding: 5rem 2rem;
+        }
+        
+        .quick-solutions-intro {
+            font-size: 1.35rem;
+            text-align: center;
+            margin-bottom: 3rem;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .solutions-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 20px rgba(0, 139, 139, 0.15);
+            border-left: 5px solid #9B59B6;
+            max-width: 1000px;
+            margin: 0 auto 2rem;
+        }
+        
+        .solutions-header {
+            background: linear-gradient(135deg, #9B59B6 0%, #7C3AED 100%);
+            color: #FFFFFF;
+            padding: 2rem;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: all 0.3s ease;
+        }
+        
+        .solutions-header:hover {
+            background: linear-gradient(135deg, #7C3AED 0%, #9B59B6 100%);
+        }
+        
+        .solutions-header h3 {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin: 0 0 0.5rem 0;
+        }
+        
+        .solutions-subtitle {
+            font-size: 1.4rem;
+            font-weight: 600;
+            opacity: 0.95;
+            margin: 0;
+            color: #D4AF37;
+        }
+        
+        .solutions-icon {
+            font-size: 2rem;
+            color: #D4AF37;
+            transition: transform 0.3s ease;
+            font-weight: 700;
+        }
+        
+        .solutions-card.active .solutions-icon {
+            transform: rotate(45deg);
+        }
+        
+        .solutions-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease, padding 0.4s ease;
+            background: #F7FAFC;
+        }
+        
+        .solutions-content.active {
+            max-height: 1400px;
+            padding: 2rem;
+        }
+        
+        .solutions-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 0;
+        }
+        
+        .solution-item {
+            padding: 1rem 1.5rem;
+            background: #FFFFFF;
+            border-radius: 10px;
+            border-left: 4px solid #D4AF37;
+            transition: all 0.3s ease;
+        }
+        
+        .solution-item:hover {
+            background: #E6F7F7;
+            transform: translateX(5px);
+            border-left-color: #008B8B;
+        }
+        
+        .solution-title {
+            color: #008B8B;
+            font-size: 1.0625rem;
+            font-weight: 700;
+            display: block;
+            margin-bottom: 0.25rem;
+        }
+        
+        .solution-desc {
+            color: #718096;
+            font-size: 0.9375rem;
+            line-height: 1.5;
+        }
+        
+        .quick-solutions-cta {
+            text-align: center;
+            margin-top: 2rem;
+        }
+        
+        /* Get Featured */
+        .get-featured {
+            background: #F7FAFC;
+            padding: 5rem 2rem;
+            border-radius: 20px;
+        }
+        
+        .get-featured p {
+            font-size: 1.25rem;
+            text-align: center;
+            max-width: 900px;
+            margin: 0 auto 1.5rem;
+            line-height: 1.8;
+        }
+        
+        .get-featured-cta {
+            text-align: center;
+            margin-top: 2.5rem;
+        }
+        
+        .get-featured-subtitle {
+            font-size: 1.125rem;
+            color: #718096;
+            font-style: italic;
+            margin-top: 1rem;
+        }
+        
+        /* About */
+        .about-section {
+            background: #F7FAFC;
+            padding: 5rem 2rem;
+            border-radius: 20px;
+        }
+        
+        .about-intro {
+            text-align: center;
+            font-size: 1.125rem;
+            color: #008B8B;
+            margin-bottom: 2rem;
+            font-weight: 600;
+        }
+        
+        .about-content {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+        
+        .about-content p {
+            font-size: 1.125rem;
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+        }
+        
+        .systems-with-soul {
+            color: #9B59B6;
+            font-weight: 700;
+            font-size: 1.25rem;
+        }
+        
+        /* Testimonials */
+        .testimonials {
+            background: linear-gradient(135deg, #9B59B6 0%, #7C3AED 100%);
+            padding: 5rem 2rem;
+            border-radius: 20px;
+        }
+        
+        .testimonials h2 {
+            color: #FFFFFF;
+        }
+        
+        .testimonials h2::after {
+            background: linear-gradient(90deg, transparent, #D4AF37, transparent);
+        }
+        
+        .testimonials-intro {
+            font-size: 1.25rem;
+            text-align: center;
+            color: #FFFFFF;
+            margin-bottom: 1.5rem;
+        }
+        
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+        
+        .testimonial-card {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .testimonial-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 30px rgba(0, 0, 0, 0.15);
+        }
+        
+        .testimonial-text {
+            font-size: 1.0625rem;
+            line-height: 1.8;
+            margin-bottom: 1.5rem;
+            font-style: italic;
+            color: #2D3748;
+        }
+        
+        .testimonial-author {
+            font-weight: 700;
+            color: #008B8B;
+        }
+        
+        .testimonial-role {
+            font-size: 0.9375rem;
+            color: #718096;
+        }
+        
+        .testimonials-link {
+            text-align: center;
+            margin-top: 2rem;
+        }
+        
+        .testimonials-link a {
+            color: #D4AF37;
+            text-decoration: underline;
+            font-weight: 600;
+        }
+        
+        /* Footer */
+        footer {
+            background: linear-gradient(135deg, #006666 0%, #004D4D 100%);
+            color: #F7FAFC;
+            padding: 4rem 2rem 2rem;
+        }
+        
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        .footer-newsletter {
+            text-align: center;
+            margin-bottom: 3rem;
+            padding-bottom: 3rem;
+            border-bottom: 1px solid rgba(247, 250, 252, 0.2);
+        }
+        
+        .footer-newsletter h3 {
+            font-size: 1.75rem;
+            color: #D4AF37;
+            margin-bottom: 1rem;
+        }
+        
+        .footer-newsletter p {
+            font-size: 1.125rem;
+            margin-bottom: 2rem;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .newsletter-form {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+        
+        .newsletter-form input {
+            padding: 1rem 1.5rem;
+            border-radius: 50px;
+            border: none;
+            font-size: 1rem;
+            font-family: 'Lora', Georgia, serif;
+        }
+        
+        .newsletter-form button {
+            padding: 1.25rem 2rem;
+            background: #9B59B6;
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1.25rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-family: 'Futura', 'Avenir Next', sans-serif;
+        }
+        
+        .newsletter-form button:hover {
+            background: #7C3AED;
+            transform: translateY(-2px);
+        }
+        
+        .footer-contact {
+            text-align: center;
+        }
+        
+        .footer-contact p {
+            margin-bottom: 0.75rem;
+            font-size: 1rem;
+        }
+        
+        .footer-contact a {
+            color: #D4AF37;
+            text-decoration: none;
+        }
+        
+        .footer-tagline {
+            color: #D4AF37;
+            font-style: italic;
+            margin-top: 2rem;
+            font-size: 1.35rem;
+            font-weight: 700;
+        }
+        
+        .footer-closing {
+            text-align: center;
+            margin-top: 2rem;
+            padding-top: 2rem;
+            border-top: 1px solid rgba(247, 250, 252, 0.2);
+            color: #D4AF37;
+            font-size: 1.25rem;
+            font-style: italic;
+            font-weight: 600;
+        }
+        
+        /* Mobile line breaks */
+        .mobile-break {
+            display: none;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .mobile-menu-toggle {
+                display: block;
+            }
+            
+            .nav-links {
+                display: none;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: #FFFFFF;
+                flex-direction: column;
+                padding: 2rem;
+                gap: 1rem;
+                box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            }
+            
+            .nav-links.active {
+                display: flex;
+            }
+            
+            h2 {
+                font-size: 2.25rem;
+            }
+            
+            .hero h1 {
+                font-size: 2rem;
+                padding: 1rem 1.5rem;
+                line-height: 1.4;
+            }
+            
+            .hero-questions {
+                font-size: 1.25rem;
+            }
+            
+            .hero-question {
+                font-size: 1.25rem;
+                padding: 0.75rem 1rem;
+                display: block;
+            }
+            
+            .hero-tagline {
+                font-size: 1.35rem;
+                padding: 1rem 1.5rem;
+            }
+            
+            .mobile-break {
+                display: block;
+            }
+        }
+        
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <div>
+                <div class="logo-text">BRISK AI SOLUTIONS</div>
+                <div class="tagline-nav">Systems with Soul</div>
+            </div>
+            <button class="mobile-menu-toggle" onclick="toggleMobileMenu()">☰</button>
+            <div class="nav-links" id="navLinks">
+                <a href="#services">Services</a>
+                <a href="#free-assessment">Free Assessment</a>
+                <a href="#quick-solutions">Quick Solutions</a>
+                <a href="#get-featured">Get Featured</a>
+                <a href="#about">About</a>
+                <a href="#testimonials">Testimonials</a>
+                <a href="#connect">Connect</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO WITH ALL CHANGES -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1><span class="gold-highlight">Your Mission</span> Is Bigger<br class="mobile-break"> Than Your Current Capacity.<br>
+            <span class="gold-highlight">Scale</span> Without Grinding<br class="mobile-break"> Yourself Down.</h1>
+            <div class="hero-questions">
+                <div class="hero-question">→ What if growth felt sustainable<br class="mobile-break"> instead of exhausting?</div>
+                <div class="hero-question">→ What if your impact could match<br class="mobile-break"> your vision?</div>
+            </div>
+            <p class="hero-tagline">It can. Your Mission, Amplified.</p>
+            <a href="https://calendar.app.google/tpFAYs8wqYog7vae7" class="btn-primary">
+                Let's Talk
+                <span style="display: block; font-size: 0.85rem; font-weight: 500; margin-top: 0.25rem; opacity: 0.95;">Get personalized solutions</span>
+            </a>
+        </div>
+    </section>
+
+    <div class="container">
+        <!-- SERVICES WITH MOVED STATEMENT -->
+        <section id="services">
+            <h2>Services</h2>
+            <p class="services-intro">High impact strategy + soulful systems = Built for impact. Designed for sustainability.</p>
+            <p class="services-tagline">Here's how we turn that vision into reality:</p>
+            <div class="services-grid">
+                
+                <div class="service-card">
+                    <div class="service-header" onclick="toggleService(this)">
+                        <div>
+                            <h3>From Chaos to Clarity</h3>
+                            <p class="service-subtitle">Strategic Foundations</p>
+                        </div>
+                        <span class="service-icon">+</span>
+                    </div>
+                    <div class="service-content">
+                        <p class="service-description">Identify what's actually blocking your growth and where systems can create leverage. We map your biggest opportunities and build a roadmap that honors both your mission and your capacity.</p>
+                        <div class="service-when">
+                            <strong>When you need:</strong>
+                            <p class="service-when-text">A clear roadmap before you invest in implementation or continue to waste money on trial and error</p>
+                        </div>
+                        <div class="service-cta">
+                            <a href="https://calendar.app.google/tpFAYs8wqYog7vae7" class="btn-primary">Get the Clarity You Need</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-header" onclick="toggleService(this)">
+                        <div>
+                            <h3>Built to Breathe. Designed to Grow.</h3>
+                            <p class="service-subtitle">Implementation & Systems Buildout</p>
+                        </div>
+                        <span class="service-icon">+</span>
+                    </div>
+                    <div class="service-content">
+                        <p class="service-description">You've got the roadmap. Now let's build it. Full implementation support for launches, automation, marketing systems, and operational workflows - with package options from essential buildout to white-glove support.</p>
+                        <div class="service-when">
+                            <strong>When you need:</strong>
+                            <p class="service-when-text">Expert execution to bring your strategy to life</p>
+                        </div>
+                        <div class="service-cta">
+                            <a href="https://calendar.app.google/tpFAYs8wqYog7vae7" class="btn-primary">Free Up Your Time & Energy</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-header" onclick="toggleService(this)">
+                        <div>
+                            <h3>From Launch to Legacy</h3>
+                            <p class="service-subtitle">Optimization & Scalable Growth</p>
+                        </div>
+                        <span class="service-icon">+</span>
+                    </div>
+                    <div class="service-content">
+                        <p class="service-description">You've proven your offer works. Now let's amplify it. Refine your systems, create new passive income streams, and build sustainable growth that serves more people while demanding less of your energy.</p>
+                        <div class="service-when">
+                            <strong>When you need:</strong>
+                            <p class="service-when-text">To transform one success into ongoing, leveraged revenue</p>
+                        </div>
+                        <div class="service-cta">
+                            <a href="https://calendar.app.google/tpFAYs8wqYog7vae7" class="btn-primary">Bring Your Vision to Life</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="free-assessment" class="lead-magnet">
+            <h2>Not sure where to start? Get your free bottleneck assessment.</h2>
+            <p>Before you invest in systems or strategy, let's identify what's blocking your growth. Get a personalized assessment with 2-3 actionable solutions you can implement right away.</p>
+            <form class="lead-magnet-form" onsubmit="handleLeadMagnet(event)">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <button type="submit">Get My Free Assessment</button>
+            </form>
+            <p class="lead-magnet-note">Free. Fast. Actionable.</p>
+        </section>
+
+        <section id="quick-solutions" class="quick-solutions">
+            <h2>Need Something Specific?</h2>
+            <p class="quick-solutions-intro">Sometimes you don't need a full system—you need one precise solution. We offer tactical support for mission-driven businesses ready to solve a specific challenge.</p>
+            
+            <div class="solutions-card">
+                <div class="solutions-header" onclick="toggleSolutions(this)">
+                    <div>
+                        <h3>Services Available</h3>
+                        <p class="solutions-subtitle">Click to view all tactical solutions</p>
+                    </div>
+                    <span class="solutions-icon">+</span>
+                </div>
+                <div class="solutions-content">
+                    <div class="solutions-grid">
+                        <div class="solution-item">
+                            <span class="solution-title">Custom GPT development</span>
+                            <span class="solution-desc">for client engagement or internal team use</span>
+                        </div>
+                        <div class="solution-item">
+                            <span class="solution-title">Copywriting support</span>
+                            <span class="solution-desc">sales pages, email sequences, website content</span>
+                        </div>
+                        <div class="solution-item">
+                            <span class="solution-title">Email nurture sequences</span>
+                            <span class="solution-desc">automated relationship-building that converts</span>
+                        </div>
+                        <div class="solution-item">
+                            <span class="solution-title">Landing pages</span>
+                            <span class="solution-desc">high-converting pages for offers, webinars, lead magnets</span>
+                        </div>
+                        <div class="solution-item">
+                            <span class="solution-title">Process automation</span>
+                            <span class="solution-desc">transform manual workflows into streamlined systems</span>
+                        </div>
+                        <div class="solution-item">
+                            <span class="solution-title">Chatbot development</span>
+                            <span class="solution-desc">24/7 client support and lead qualification</span>
+                        </div>
+                        <div class="solution-item">
+                            <span class="solution-title">AI tool setup & personalization</span>
+                            <span class="solution-desc">get the right tools working for YOUR business</span>
+                        </div>
+                        <div class="solution-item">
+                            <span class="solution-title">Marketing campaign buildout</span>
+                            <span class="solution-desc">launch-ready campaigns from concept to execution</span>
+                        </div>
+                        <div class="solution-item">
+                            <span class="solution-title">Content repurposing</span>
+                            <span class="solution-desc">turn one piece into multiple formats and platforms</span>
+                        </div>
+                        <div class="solution-item">
+                            <span class="solution-title">Quiz/assessment creation</span>
+                            <span class="solution-desc">lead gen + segmentation tool</span>
+                        </div>
+                        <div class="solution-item">
+                            <span class="solution-title">CRM setup & optimization</span>
+                            <span class="solution-desc">so leads don't fall through cracks</span>
+                        </div>
+                        <div class="solution-item">
+                            <span class="solution-title">Social media content calendars</span>
+                            <span class="solution-desc">AI-assisted planning & scheduling</span>
+                        </div>
+                        <div class="solution-item">
+                            <span class="solution-title">Webinar/workshop tech setup</span>
+                            <span class="solution-desc">registration, reminders, replays</span>
+                        </div>
+                        <div class="solution-item">
+                            <span class="solution-title">Analytics & tracking setup</span>
+                            <span class="solution-desc">know what's actually working</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="quick-solutions-cta">
+                <a href="https://calendar.app.google/tpFAYs8wqYog7vae7" class="btn-primary">Let's Fix It</a>
+                <p style="margin-top: 1rem; font-size: 1.35rem; color: #D4AF37; font-weight: 700;">Quick Solutions. Powerful Impact.</p>
+            </div>
+        </section>
+
+        <section id="get-featured" class="get-featured">
+            <h2>Entrepreneurs on a Mission Interview Series</h2>
+            <p><strong>People connect with people, not logos.</strong></p>
+            <p>These spotlight conversations showcase the heart, wisdom, and mission behind wellness entrepreneurs doing meaningful work. Share your story. Build authority. Let your ideal clients feel like they already know you.</p>
+            <p><strong>Polished interviews. Strategic positioning. Content you can use everywhere.</strong></p>
+            <div class="get-featured-cta">
+                <a href="#" class="btn-primary">Share Your Mission</a>
+                <p class="get-featured-subtitle">Apply to be featured in the Entrepreneurs on a Mission Interview Series</p>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <h2>This work is personal to me.</h2>
+            <p class="about-intro">I am Danyel Brisk. Glad you're here.</p>
+            <div class="about-content">
+                <p>I've been a holistic wellness practitioner. I've run healing circles, taught "Healing Alternatives" in college, and devoted years to making holistic health accessible to people who need it.</p>
+                
+                <p>And I've watched too many brilliant practitioners, coaches, and wellness entrepreneurs struggle—not because their work isn't powerful, but because they're drowning in the operational chaos of running a business.</p>
+                
+                <p><strong>That was me.</strong></p>
+                
+                <p>Now I'm following my passion for helping others with their businesses so you don't have to be in that situation any longer.</p>
+                
+                <p><strong>You shouldn't have to choose between serving clients and managing the backend.</strong></p>
+                
+                <p>That's why I now specialize in <span class="systems-with-soul">building systems with soul</span>—strategy and automation that lets mission-driven leaders expand their reach without grinding themselves down.</p>
+                
+                <p>I understand your world. I speak your language. And I know how to build the capacity your mission deserves.</p>
+                
+                <p style="font-weight: 700; font-size: 1.25rem; color: #008B8B; margin-top: 2rem;">Let's turn your vision into reality.</p>
+            </div>
+        </section>
+
+        <section id="testimonials" class="testimonials">
+            <h2>What Mission-Driven Leaders Are Saying</h2>
+            <p class="testimonials-intro"><strong>Building something meaningful? So are we.</strong></p>
+            <p class="testimonials-intro">As we grow this community of mission-driven entrepreneurs, this space will showcase the voices of leaders who've scaled sustainably, expanded their impact, and refused to grind themselves down in the process.</p>
+            
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"I'm excited to see how AI and automation can help wellness practitioners like me spend less time on admin and more time with clients."</p>
+                    <p class="testimonial-author">Coming Soon</p>
+                    <p class="testimonial-role">Early Adopter</p>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"The idea of systems that feel human and authentic is exactly what the wellness industry needs right now."</p>
+                    <p class="testimonial-author">Coming Soon</p>
+                    <p class="testimonial-role">Launch Partner</p>
+                </div>
+                <div class="testimonial-card">
+                    <p class="testimonial-text">"Can't wait to work with someone who actually understands the wellness space and builds systems with soul."</p>
+                    <p class="testimonial-author">Coming Soon</p>
+                    <p class="testimonial-role">Future Client</p>
+                </div>
+            </div>
+            
+            <div class="testimonials-link">
+                <p style="color: #FFFFFF;">If we've worked together, I'd love to feature your story here. <a href="https://calendar.app.google/tpFAYs8wqYog7vae7">Share your feedback</a></p>
+            </div>
+        </section>
+    </div>
+
+    <footer id="connect">
+        <div class="footer-content">
+            <div class="footer-newsletter">
+                <h3>Stay Connected</h3>
+                <p>Get heart-centered strategies, insights, and wellness-aligned systems delivered to your inbox. Sustainable growth that gives you the breathing room and peace-of-mind you are looking for.</p>
+                <form class="newsletter-form" onsubmit="handleNewsletter(event)">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <button type="submit">Join the Community</button>
+                </form>
+            </div>
+            
+            <div class="footer-contact">
+                <p><strong>Contact:</strong></p>
+                <p>Email: <a href="mailto:DanyelBrisk@gmail.com">DanyelBrisk@gmail.com</a></p>
+                <p>Phone: <a href="tel:+17042930412">704-293-0412</a></p>
+                <p>LinkedIn: <a href="https://www.linkedin.com/in/danyel-brisk" target="_blank">Connect with Danyel</a></p>
+                <p class="footer-tagline">Systems with Soul</p>
+            </div>
+            
+            <div class="footer-closing">
+                Reach the people you're meant to serve.
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleService(header) {
+            const card = header.parentElement;
+            const content = header.nextElementSibling;
+            const allCards = document.querySelectorAll('.service-card');
+            const allContents = document.querySelectorAll('.service-content');
+            
+            allCards.forEach(c => {
+                if (c !== card) c.classList.remove('active');
+            });
+            allContents.forEach(c => {
+                if (c !== content) c.classList.remove('active');
+            });
+            
+            card.classList.toggle('active');
+            content.classList.toggle('active');
+        }
+        
+        function toggleSolutions(header) {
+            const card = header.parentElement;
+            const content = header.nextElementSibling;
+            card.classList.toggle('active');
+            content.classList.toggle('active');
+        }
+        
+        function toggleMobileMenu() {
+            document.getElementById('navLinks').classList.toggle('active');
+        }
+        
+        function handleLeadMagnet(event) {
+            event.preventDefault();
+            alert('Assessment request received! For now, please book a call directly.');
+            window.location.href = 'https://calendar.app.google/tpFAYs8wqYog7vae7';
+        }
+        
+        function handleNewsletter(event) {
+            event.preventDefault();
+            alert('Newsletter signup coming soon! Contact us directly.');
+        }
+        
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                const href = this.getAttribute('href');
+                if (href !== '#') {
+                    e.preventDefault();
+                    const target = document.querySelector(href);
+                    if (target) {
+                        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                        document.getElementById('navLinks').classList.remove('active');
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
